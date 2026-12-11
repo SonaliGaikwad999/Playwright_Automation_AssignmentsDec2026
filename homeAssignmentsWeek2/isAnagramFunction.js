@@ -1,7 +1,7 @@
 //To check a string isAnagram() 
 
 function isAnagram(s1,s2){
-s1=s1.replace(/\s/g,"").toLowerCase();//Removed spaces & convert all letters to lower case
+s1=s1.replace(/\s/g,"").toLowerCase();//Removed spaces & converted all letters to lower case
 s2=s2.replace(/\s/g,"").toLowerCase();
 
 let str1=s1.split("").sort().join("");//Sorted the Characters
